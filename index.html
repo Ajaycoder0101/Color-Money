@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,
+initial-scale=1.0,
+maximum-scale=1.0,
+user-scalable=no">
+
+<title>Color Prediction Game</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎨 Color Prediction</h1>
+
+    <p class="made">
+        Made by Ajay Yadav
+    </p>
+
+    <div class="top">
+<div class="box">
+    <h3>💰 Wallet</h3>
+    <span id="wallet">₹0</span>
+</div>
+        <div class="box">
+            <h3>Score</h3>
+            <span id="score">0</span>
+        </div>
+
+        <div class="box">
+            <h3>High Score</h3>
+            <span id="highscore">0</span>
+        </div>
+
+        <div class="box">
+            <h3>Time</h3>
+            <span id="timer">30</span>
+        </div>
+
+    </div>
+
+    <div id="startScreen">
+
+        <h2>Ready To Play?</h2>
+
+        <button id="startBtn">
+            ▶ START GAME
+        </button>
+
+    </div>
+
+    <div id="game" style="display:none;">
+
+        <h2 class="guess">
+            Select This Color
+        </h2>
+
+        <h1 id="colorName">
+            RED
+        </h1>
+
+        <div id="buttons">
+
+        </div>
+
+        <h2 id="message">
+
+        </h2>
+
+        <div class="control">
+
+            <button id="pauseBtn">
+                ⏸ Pause
+            </button>
+
+            <button id="restartBtn">
+                🔄 Restart
+            </button>
+
+        </div>
+
+    </div>
+
+    <div id="gameOver">
+
+        <h2>🎉 Game Over</h2>
+
+        <h3>
+            Final Score :
+            <span id="finalScore">
+                0
+            </span>
+Virtual Wallet :
+<span id="finalWallet">₹0</span>
+</h3>
+
+
+        <button id="playAgain">
+            ▶ Play Again
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
